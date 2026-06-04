@@ -5,7 +5,7 @@ Patient-level datasets are not included in this repository because of institutio
 Place the following files in this directory before running the analysis notebook:
 
 - `THA_full_dataset_695.csv`
-- `THA_analysis_dataset_570.csv`
+- `THA_analysis_dataset_568.csv`
 - `External_dataset_Chungnam_preprocessed.csv`
 - `External_dataset_Jungang_preprocessed.csv`
 
